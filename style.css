@@ -61,3 +61,7 @@ form{display:flex;flex-direction:column;min-height:100%}
 .plain{background:transparent}
 .data button{width:100%;margin-top:8px}
 @media(max-width:360px){header,footer,main,.content,.bar{padding-inline:10px}article,.tile{padding:10px}.line,.check{font-size:13px}.pack{font-size:12px;padding:4px}.tile .food{width:42%}.step b{min-width:24px}}
+.sync{display:block;font-size:13px;color:#944320;padding:3px 0}
+#login{gap:12px;margin-top:30px}
+#login p{color:var(--red)}
+form .sync{position:sticky;top:0;background:white}
