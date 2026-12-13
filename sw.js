@@ -1,5 +1,5 @@
-const prefix='snack:'+self.registration.scope+':',version=prefix+'3'
-const files=['./','./index.html','./app.js','./style.css','./manifest.webmanifest','./icon.png','./small.png']
+const prefix='snack:'+self.registration.scope+':',version=prefix+'4'
+const files=['./','./index.html','./config.js','./sync.js','./app.js','./style.css','./manifest.webmanifest','./icon.png','./small.png']
 self.oninstall=e=>e.waitUntil(caches.open(version).then(c=>c.addAll(files.map(f=>new Request(new URL(f,self.location.href),{cache:'reload'})))))
 self.onactivate=e=>e.waitUntil((async()=>{
 for(const k of await caches.keys())if(k.startsWith(prefix)&&k!==version)await caches.delete(k)
