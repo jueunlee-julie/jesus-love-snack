@@ -1,0 +1,63 @@
+*{box-sizing:border-box;touch-action:manipulation}
+:root{--red:#d8422c;--line:#eee6dc;--safe:env(safe-area-inset-bottom,0px);font:15px -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",sans-serif;color:#35241e;background:#fffaf3;letter-spacing:-.4px}
+body,dialog{margin:auto;width:min(100%,480px)}
+header,footer,.bar,.head{background:#fffaf3;position:sticky;z-index:2;top:0;padding:calc(10px + env(safe-area-inset-top)) 16px 12px}
+footer{position:fixed;top:auto;bottom:0;left:0;right:0;margin:auto;max-width:480px;background:white;border-top:1px solid var(--line);padding:10px 16px calc(4px + var(--safe))}
+main{padding:0 16px calc(150px + var(--safe))}
+.row,.line,button,label,h1,h2,h3,.step,nav,.pair{display:flex;align-items:center;gap:7px}
+.row,.line{justify-content:space-between}
+h1,h2,h3{margin:0;font-size:18px;font-weight:800}
+h1{font-size:23px;letter-spacing:-1px;height:42px;margin-bottom:6px}
+h3{font-size:16px;margin:10px 0 2px}
+svg{width:21px;height:21px;flex:none}
+header h1{font-size:clamp(18px,5.6vw,23px);white-space:nowrap}
+h1 svg{width:29px;height:29px;color:var(--red)}
+.food{width:32px;height:32px}
+.pair>* ,nav button{flex:1;min-width:0}
+.tile{position:relative;padding:13px;background:#ffe1d8;border-radius:20px;color:#942b1b;font-weight:750;font-size:14px}
+.tile+div{background:#ffedb2;color:#804507}
+.tile .food{position:absolute;width:46%;height:80%;right:2px;bottom:3px}
+.tile strong{display:block;font-size:36px;line-height:1.15;margin-top:4px}
+small,.muted{font-size:13px;font-weight:500;color:#796e65}
+strong small{color:inherit;font-size:16px;margin-left:3px}
+button,input{font:inherit;letter-spacing:inherit;color:inherit;background:white;border:1px solid #e7dfd6;border-radius:13px;min-height:44px;min-width:44px;padding:0 10px}
+button{font-weight:700;cursor:pointer;justify-content:center;white-space:nowrap}
+button:active{filter:brightness(.92)}
+button:disabled{opacity:.42;cursor:default}
+.primary{background:var(--red);color:white;border:0}
+footer>.primary{width:100%;height:52px;font-size:18px;border-radius:16px}
+nav button{border:none;flex-direction:column;font-size:12px;gap:3px;height:57px;color:#80766e}
+.active,.danger,h2 b{color:var(--red)}
+.search{background:white;padding:0 10px;border:1px solid var(--line);border-radius:14px;color:#73665d;width:135px}
+.search input{width:100%;padding:0;border:none;min-width:0}
+input{font-size:16px}
+.search input::placeholder{font-size:14px}
+article,.empty{background:white;border:1px solid var(--line);border-radius:21px;margin-top:12px;padding:15px;box-shadow:0 3px 7px #70421808}
+.empty{text-align:center;padding:40px 0;color:#796e65}
+.ticket{font-size:25px;letter-spacing:-1px;overflow-wrap:anywhere}
+.badge,.pack{font-size:13px;background:#e1f3ed;color:#106852;padding:4px 7px;border-radius:7px;display:inline-flex;align-items:center;gap:3px;font-weight:bold}
+.badge{background:#fff0df;color:#a34c13;white-space:nowrap}
+.pack svg{width:15px;height:15px}
+.line{min-height:46px;gap:2px;font-size:14px}
+.check,.qty,.step button,.plain{border:none;padding:0}
+.check{justify-content:start;gap:6px;flex:1}
+.box{width:21px;height:21px;border:1.6px solid #cec4bb;border-radius:7px}
+.some,.done .box{background:#398774;color:white;border:none}
+.done .check,.done .qty{color:#928c86;text-decoration:line-through}
+.qty{background:#faf6ef;border-radius:11px;min-width:55px}
+.summary{border-top:1px dashed #dfd4ca;margin:9px 0 13px;padding-top:13px;font-size:14px}
+.pair .primary{flex:1.6}
+dialog{max-width:100%;max-height:100%;height:100%;padding:0;border:none;color:inherit;background:#fffaf3}
+body:has(dialog[open]){overflow:hidden}
+form{display:flex;flex-direction:column;min-height:100%}
+.head{border-bottom:1px solid var(--line)}
+.content{padding:10px 16px;flex:1}
+.content article{padding:6px 12px 10px}
+.bar{top:auto;bottom:0;background:white;padding:10px 16px calc(10px + var(--safe))}
+.step{gap:0;font-weight:bold}
+.step button{font-size:21px;background:#faf5ef}
+.step b{text-align:center;min-width:30px}
+#number{width:50%;font-size:21px;font-weight:bold}
+.plain{background:transparent}
+.data button{width:100%;margin-top:8px}
+@media(max-width:360px){header,footer,main,.content,.bar{padding-inline:10px}article,.tile{padding:10px}.line,.check{font-size:13px}.pack{font-size:12px;padding:4px}.tile .food{width:42%}.step b{min-width:24px}}

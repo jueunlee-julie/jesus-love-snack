@@ -1,0 +1,6 @@
+{
+ "name":"Jesus Love & 축복의 거리","short_name":"Jesus Love & 축복의 거리","lang":"ko",
+ "start_url":"./","scope":"./","display":"standalone","orientation":"portrait",
+ "theme_color":"#fffaf3","background_color":"#fffaf3",
+ "icons":[{"src":"./icon.png","sizes":"512x512","type":"image/png"},{"src":"./small.png","sizes":"192x192","type":"image/png"}]
+}
